@@ -1,0 +1,48 @@
+.game-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(45deg, #ff9a9e 0%, #fad0c4 99%, #fad0c4 100%);
+  color: #333;
+  padding: 10px;
+  font-family: 'Comic Sans MS', cursive; /* Funny Font */
+}
+
+.scoreboard { display: flex; align-items: center; gap: 15px; margin-bottom: 10px; }
+.score-card { background: white; padding: 8px; border-radius: 20px; text-align: center; width: 85px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); border: 3px solid transparent; }
+.active-turn { border-color: #ff4757; transform: scale(1.1); }
+.score-thumb { width: 50px; height: 50px; border-radius: 50%; object-fit: cover; }
+.player-name { font-size: 0.8rem; font-weight: bold; margin: 0; }
+
+.status-box { text-align: center; margin: 10px; height: 60px; }
+.taunt-text { font-size: 1.1rem; color: #d63031; font-weight: bold; margin: 0; }
+.timer-pill { background: #333; color: white; padding: 4px 12px; border-radius: 20px; font-size: 0.9rem; margin-top: 5px; }
+
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap: 10px;
+  background: #333;
+  padding: 10px;
+  border-radius: 15px;
+}
+
+.square {
+  width: 100px; height: 100px; background: white; border: none; border-radius: 10px;
+  display: flex; justify-content: center; align-items: center; cursor: pointer;
+}
+
+.cell-img { width: 85px; height: 85px; border-radius: 50%; object-fit: cover; }
+.winner-bg { background: #55efc4 !important; }
+
+@media (max-width: 480px) {
+  .board { grid-template-columns: repeat(3, 85px); }
+  .square { width: 85px; height: 85px; }
+  .cell-img { width: 70px; height: 70px; }
+}
+
+.btn { padding: 10px 20px; border: none; border-radius: 10px; cursor: pointer; font-weight: bold; margin-top: 20px; }
+.reset { background: #6c5ce7; color: white; }
+.clear { background: #b2bec3; }
+.low-time { color: #ff7675; font-weight: 900; }
